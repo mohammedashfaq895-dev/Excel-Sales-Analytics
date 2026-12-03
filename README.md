@@ -1,44 +1,49 @@
-## Sales Report :
+📊 Sales & Finance Analytics in Excel
+An end-to-end Business Intelligence project utilizing Power Query, Power Pivot, and DAX to transform raw transactional data into actionable sales and financial reports.
 
+📈 Sales Analytics
+Deliverables:
 
-- **Project objective:** 
+Customer Performance Report: Evaluates net sales, growth metrics, and customer-level profitability.
 
-    **1.** Create a _[customer performance report](https://github.com/mohammedashfaq895-dev/Excel-Sales-Analytics/blob/main/Customer%20Performance%20Report.pdf)_ 
+Market Performance vs. Target Report: Benchmarks regional sales performance against established targets to identify variances.
 
-    **2.** Conduct a comprehensive comparison between _[market performance and sales targets](https://github.com/mohammedashfaq895-dev/Excel-Sales-Analytics/blob/main/Market%20Performance%20vs%20Target%20Report.pdf)_
+Business Impact:
 
-- **Purpose of sales analytics:** Empower businesses to monitor and evaluate their sales activities and performance.
+Performance Tracking: Monitors core sales KPIs and uncovers seasonal purchasing patterns across regions.
 
-- **Importance of analyzing sales data:** Identify sales patterns and track key performance indicators (KPIs).
+Commercial Strategy: Provides data-backed insights to optimize customer discount structures and strengthen contract negotiations.
 
-- **Role of reports:** Determine effective customer discounts, facilitate negotiations with consumers, and identify potential business expansion opportunities in promising countries.
+Market Expansion: Pinpoints high-performing countries to guide strategic expansion opportunities.
 
+💰 Finance Analytics
+Deliverables:
 
-## Finance Report :
+P&L Statement by Fiscal Year & Months: Tracks revenue, COGS, gross margin, and net profit trends across fiscal periods (also available as a standalone Fiscal Year Summary).
 
-- **Project objective:** 
+P&L Statement by Markets: Breaks down profitability and cost structures across global operating markets.
 
-    **1.** Create Profit and Loss (P&L) reports by _[Fiscal Year](https://github.com/mohammedashfaq895-dev/Excel-Sales-Analytics/blob/main/P%26L%20Statement%20by%20Fiscal%20Year.pdf)_ & _[Months](https://github.com/mohammedashfaq895-dev/Excel-Sales-Analytics/blob/main/P%26L%20Statement%20by%20Months.pdf)_ 
+Business Impact:
 
-   **2.** Create Profit and Loss (P&L) reports by _[Markets](https://github.com/mohammedashfaq895-dev/Excel-Sales-Analytics/blob/main/P%26L%20Statement%20by%20Markets.pdf)_
+Financial Evaluation: Establishes a reliable baseline for benchmarking current performance against historical periods and industry peers.
 
-- **Purpose of sales analytics:** Evaluation of financial performance, support decision-making, and facilitate communication with stakeholders.
+Budgeting & Forecasting: Aligns financial planning with broader strategic goals to support executive decision-making.
 
-- **Importance of analyzing Finance data:** Aid in benchmarking against industry peers and previous periods Foundation for budgeting and forecasting.
+Stakeholder Alignment: Delivers clear, standardized reporting to build confidence in the organization's financial outlook.
 
-- **Role of reports:** Align financial planning with strategic goals Instill confidence in the organization's financial outlook.
+🛠️ Technical & Analytical Skills Applied
+Data Engineering & Modeling
+ETL Pipeline (Power Query): Extracted, cleaned, and transformed raw multi-source datasets into a structured, analysis-ready format.
 
+Custom Calendar Table: Built a dynamic date table in Power Query to derive custom fiscal months and quarters.
 
-## Technical & Soft Skills:
-- [x]	Proficiency in ETL methodology (Extract, Transform, Load).
-- [x]	Skills to generate a date table using Power Query.
-- [x]	Ability to derive fiscal months and quarters.
-- [x]	Establishing data model relationships with Power Pivot.
-- [x]	Proficiency in incorporating supplementary data into an existing data model.
-- [x]	Utilizing DAX to create calculated columns.
+Data Modeling (Power Pivot): Designed a star-schema data model by establishing table relationships and integrating supplementary datasets.
 
-## Soft Skills:
-- [x]	Refined understanding of Sales & Finance Reports
-- [x]	Designing user-centric reports with empathy in mind.
-- [x]	Optimization of report generation through meticulous fine-tuning.
-- [x]	Developing a systematic approach to devising a report building plan.
+DAX Calculations: Authored custom DAX formulas and calculated columns to compute dynamic variances, margins, and fiscal metrics.
+
+Business & Reporting Competencies
+Domain Acumen: Applied core financial and commercial principles to structure accurate P&L and sales variance reports.
+
+User-Centric Design: Formatted reports with clear visual hierarchy and stakeholder empathy for rapid executive consumption.
+
+Process Optimization: Standardized and fine-tuned report generation workflows to ensure accuracy and scalability.
